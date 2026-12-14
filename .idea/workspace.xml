@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2070ddcd-e28a-4398-9b3b-1bac74b6665e" name="Changes" comment="Realised the base structure of the project.">
-      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exceptions/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exceptions/tokens_exhausted.py" afterDir="false" />
+    <list default="true" id="2070ddcd-e28a-4398-9b3b-1bac74b6665e" name="Changes" comment="Realised the Agent class with the method execute. It was also realized the file tokens_exhausted.py with the class TokensExhaustedException.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/agent_logic/agent.py" beforeDir="false" afterPath="$PROJECT_DIR$/agent_logic/agent.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/agent_logic/tools.py" beforeDir="false" afterPath="$PROJECT_DIR$/agent_logic/tools.py" afterDir="false" />
@@ -27,63 +24,75 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Mikefuner&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Mikefuner/TeacherAiAgent.git&quot;,
+    &quot;accountId&quot;: &quot;ce48de76-42ca-4e29-be95-ed0cb407adbe&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000385151158" />
-      <entry key="MS500" value="1.03289472358467" />
-      <entry key="S2" value="1.4258744251293718" />
-      <entry key="S5" value="1.7107456226567286" />
-      <entry key="S10" value="1.8475558066097681" />
-      <entry key="S30" value="2.6791866159576436" />
-      <entry key="S60" value="4.854088128743063" />
-      <entry key="M2" value="8.70275816272208" />
-      <entry key="M5" value="18.107246429943814" />
-      <entry key="M10" value="32.28341904238297" />
-      <entry key="M15" value="44.23835010058233" />
-      <entry key="M30" value="68.86967924370012" />
-      <entry key="H1" value="98.86093261891286" />
-      <entry key="H2" value="136.79574143440198" />
-      <entry key="H4" value="174.62941223011438" />
-      <entry key="D1" value="227.03916765827222" />
-      <entry key="W1" value="238.9180913500776" />
+      <entry key="MS100" value="1.711784432376465" />
+      <entry key="MS500" value="2.27501681751243" />
+      <entry key="S2" value="2.7475387434921497" />
+      <entry key="S5" value="2.8923165901044157" />
+      <entry key="S10" value="3.0022282643036826" />
+      <entry key="S30" value="4.209811171628797" />
+      <entry key="S60" value="6.398871457539776" />
+      <entry key="M2" value="10.52591055797688" />
+      <entry key="M5" value="18.467372798402508" />
+      <entry key="M10" value="25.02458093941032" />
+      <entry key="M15" value="29.24787716330661" />
+      <entry key="M30" value="44.43231560373963" />
+      <entry key="H1" value="83.56251344985849" />
+      <entry key="H2" value="146.93763439983903" />
+      <entry key="H4" value="216.41890332259823" />
+      <entry key="D1" value="322.043965337687" />
+      <entry key="W1" value="347.484911233804" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="8.073686544645968E-122" />
-      <entry key="S2" value="5.330500286812049E-31" />
-      <entry key="S5" value="7.775121634231855E-13" />
-      <entry key="S10" value="8.819025253915181E-7" />
-      <entry key="S30" value="0.011270536967499686" />
-      <entry key="S60" value="0.21775256748552174" />
-      <entry key="M2" value="1.4463501909401157" />
-      <entry key="M5" value="5.851870540268366" />
-      <entry key="M10" value="11.048681558342398" />
-      <entry key="M15" value="14.955366027725988" />
-      <entry key="M30" value="22.815043426129463" />
-      <entry key="H1" value="31.395508369427283" />
-      <entry key="H2" value="40.09957169659196" />
-      <entry key="H4" value="47.47937345185983" />
-      <entry key="D1" value="56.67549641032305" />
-      <entry key="W1" value="58.65596930593431" />
+      <entry key="MS100" value="1.683581695294105E-229" />
+      <entry key="MS500" value="1.7590683709350917E-46" />
+      <entry key="S2" value="4.0731148130314754E-12" />
+      <entry key="S5" value="4.4165764546676777E-5" />
+      <entry key="S10" value="0.012834311014022028" />
+      <entry key="S30" value="0.763059045631286" />
+      <entry key="S60" value="2.2718178789239323" />
+      <entry key="M2" value="3.9875662914968713" />
+      <entry key="M5" value="6.149999682825881" />
+      <entry key="M10" value="8.293644095060976" />
+      <entry key="M15" value="9.764114864309397" />
+      <entry key="M30" value="13.721043096994634" />
+      <entry key="H1" value="22.96798704624307" />
+      <entry key="H2" value="37.610722008718014" />
+      <entry key="H4" value="52.743063441480636" />
+      <entry key="D1" value="74.18199883639852" />
+      <entry key="W1" value="79.12931391431783" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9201876878280246" />
-      <entry key="MS500" value="1.0161695771576598" />
-      <entry key="S2" value="1.4209868331265567" />
-      <entry key="S5" value="1.7085909696394974" />
-      <entry key="S10" value="1.8464292451615592" />
-      <entry key="S30" value="2.6889634010769217" />
-      <entry key="S60" value="5.063630016389892" />
-      <entry key="M2" value="10.121919958312214" />
-      <entry key="M5" value="23.90270631183613" />
-      <entry key="M10" value="43.26774413098734" />
-      <entry key="M15" value="59.13108263397575" />
-      <entry key="M30" value="91.63332547023337" />
-      <entry key="H1" value="130.21985592857177" />
-      <entry key="H2" value="176.871583750693" />
-      <entry key="H4" value="222.0946397270577" />
-      <entry key="D1" value="283.71183509542163" />
-      <entry key="W1" value="297.573642044628" />
+      <entry key="MS100" value="0.8119223031826408" />
+      <entry key="MS500" value="1.4976029823879096" />
+      <entry key="S2" value="2.419419933384456" />
+      <entry key="S5" value="2.744311193332274" />
+      <entry key="S10" value="2.9307045171438597" />
+      <entry key="S30" value="4.874139351634497" />
+      <entry key="S60" value="8.561337413069127" />
+      <entry key="M2" value="14.425968429651356" />
+      <entry key="M5" value="24.56446681785191" />
+      <entry key="M10" value="33.2801519197574" />
+      <entry key="M15" value="38.98066305616183" />
+      <entry key="M30" value="58.12949149437484" />
+      <entry key="H1" value="106.50862738913771" />
+      <entry key="H2" value="184.5292440844756" />
+      <entry key="H4" value="269.148088275188" />
+      <entry key="D1" value="396.222615238777" />
+      <entry key="W1" value="426.6137123351782" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -101,7 +110,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
@@ -138,7 +147,8 @@
       <workItem from="1797163992115" duration="7451000" />
       <workItem from="1797190775027" duration="4568000" />
       <workItem from="1797197330354" duration="588000" />
-      <workItem from="1797252437963" duration="3343000" />
+      <workItem from="1797252437963" duration="3637000" />
+      <workItem from="1797269542007" duration="4883000" />
     </task>
     <task id="LOCAL-00001" summary="Realised the base structure of the project.">
       <option name="closed" value="true" />
@@ -148,7 +158,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796746524385</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Realised the Agent class with the method execute. It was also realized the file tokens_exhausted.py with the class TokensExhaustedException.">
+      <option name="closed" value="true" />
+      <created>1797256096271</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797256096271</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -167,6 +185,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Realised the base structure of the project." />
-    <option name="LAST_COMMIT_MESSAGE" value="Realised the base structure of the project." />
+    <MESSAGE value="Realised the Agent class with the method execute. It was also realized the file tokens_exhausted.py with the class TokensExhaustedException." />
+    <option name="LAST_COMMIT_MESSAGE" value="Realised the Agent class with the method execute. It was also realized the file tokens_exhausted.py with the class TokensExhaustedException." />
   </component>
 </project>

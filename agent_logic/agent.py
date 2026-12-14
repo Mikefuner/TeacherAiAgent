@@ -1,3 +1,4 @@
+from typing import Any
 from anthropic import Anthropic
 from anthropic.types import Message
 from exceptions.tokens_exhausted import TokensExhaustedException
@@ -12,7 +13,10 @@ class Agent:
     n_steps = 10
 
     def __init__(self):
-        self.messages: list[dict[str, str]] = []
+        self.messages: list[dict[str, Any]] = []
+
+    def use_tool(self, tool_name: str):
+        pass
 
     def execute(self, user_query: str):
         self.messages.append({"role": "user", "query": user_query})
@@ -25,15 +29,15 @@ class Agent:
                 model="claude-sonnet-5-5"
             )
 
-            self.messages.append({"role": "assistant", "query": response.message})
+            self.messages.append({"role": "assistant", "query": response.content})
 
             if response.stop_reason == "end_turn":
                 return "".join(block.text for block in response.content if block.type == "text")
 
-            if response.stop_reason == "max_tokens":
-                raise TokensExhaustedException()
+            if response.stop_reason == "max_tokens": raise TokensExhaustedException()
 
             tool_results = []
 
-            for block in response.blocks:
-                pass
+            for block in response.content:
+                if block.type == "tool_use":
+                    self.use_tool(block.name)
