@@ -4,16 +4,13 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2070ddcd-e28a-4398-9b3b-1bac74b6665e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/TeacherAiAgent.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agent.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="2070ddcd-e28a-4398-9b3b-1bac74b6665e" name="Changes" comment="Realised the base structure of the project.">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exceptions/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Exceptions/tokens_exhausted.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agent_logic/agent.py" beforeDir="false" afterPath="$PROJECT_DIR$/agent_logic/agent.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/agent_logic/tools.py" beforeDir="false" afterPath="$PROJECT_DIR$/agent_logic/tools.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,35 +27,101 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1,
-  "fromUser": false
-}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000385151158" />
+      <entry key="MS500" value="1.03289472358467" />
+      <entry key="S2" value="1.4258744251293718" />
+      <entry key="S5" value="1.7107456226567286" />
+      <entry key="S10" value="1.8475558066097681" />
+      <entry key="S30" value="2.6791866159576436" />
+      <entry key="S60" value="4.854088128743063" />
+      <entry key="M2" value="8.70275816272208" />
+      <entry key="M5" value="18.107246429943814" />
+      <entry key="M10" value="32.28341904238297" />
+      <entry key="M15" value="44.23835010058233" />
+      <entry key="M30" value="68.86967924370012" />
+      <entry key="H1" value="98.86093261891286" />
+      <entry key="H2" value="136.79574143440198" />
+      <entry key="H4" value="174.62941223011438" />
+      <entry key="D1" value="227.03916765827222" />
+      <entry key="W1" value="238.9180913500776" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.073686544645968E-122" />
+      <entry key="S2" value="5.330500286812049E-31" />
+      <entry key="S5" value="7.775121634231855E-13" />
+      <entry key="S10" value="8.819025253915181E-7" />
+      <entry key="S30" value="0.011270536967499686" />
+      <entry key="S60" value="0.21775256748552174" />
+      <entry key="M2" value="1.4463501909401157" />
+      <entry key="M5" value="5.851870540268366" />
+      <entry key="M10" value="11.048681558342398" />
+      <entry key="M15" value="14.955366027725988" />
+      <entry key="M30" value="22.815043426129463" />
+      <entry key="H1" value="31.395508369427283" />
+      <entry key="H2" value="40.09957169659196" />
+      <entry key="H4" value="47.47937345185983" />
+      <entry key="D1" value="56.67549641032305" />
+      <entry key="W1" value="58.65596930593431" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9201876878280246" />
+      <entry key="MS500" value="1.0161695771576598" />
+      <entry key="S2" value="1.4209868331265567" />
+      <entry key="S5" value="1.7085909696394974" />
+      <entry key="S10" value="1.8464292451615592" />
+      <entry key="S30" value="2.6889634010769217" />
+      <entry key="S60" value="5.063630016389892" />
+      <entry key="M2" value="10.121919958312214" />
+      <entry key="M5" value="23.90270631183613" />
+      <entry key="M10" value="43.26774413098734" />
+      <entry key="M15" value="59.13108263397575" />
+      <entry key="M30" value="91.63332547023337" />
+      <entry key="H1" value="130.21985592857177" />
+      <entry key="H2" value="176.871583750693" />
+      <entry key="H4" value="222.0946397270577" />
+      <entry key="D1" value="283.71183509542163" />
+      <entry key="W1" value="297.573642044628" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NCKegtwhsOjvr9mb0pLYbot0hX" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/agent_logic" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351" />
-        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-PY-263.8311.194" />
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
       </set>
     </attachedChunks>
   </component>
@@ -69,11 +132,41 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796745705597</updated>
-      <workItem from="1796745706692" duration="613000" />
+      <workItem from="1796745706692" duration="1986000" />
+      <workItem from="1796750239236" duration="5220000" />
+      <workItem from="1796838506928" duration="2409000" />
+      <workItem from="1797163992115" duration="7451000" />
+      <workItem from="1797190775027" duration="4568000" />
+      <workItem from="1797197330354" duration="588000" />
+      <workItem from="1797252437963" duration="3343000" />
     </task>
+    <task id="LOCAL-00001" summary="Realised the base structure of the project.">
+      <option name="closed" value="true" />
+      <created>1796746524385</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796746524385</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Realised the base structure of the project." />
+    <option name="LAST_COMMIT_MESSAGE" value="Realised the base structure of the project." />
   </component>
 </project>
